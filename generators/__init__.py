@@ -1,0 +1,1 @@
+"""Code generation utilities for various frameworks and patterns."""
